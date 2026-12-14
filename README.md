@@ -15,9 +15,9 @@
 
 ### About me
 
-I'm a Computer Science and AI new grad from Florida Atlantic University, based in Orlando. Over six internships at Universal, NextEra Energy, and Sparton, I've built full stack apps and AI tools that teams actually adopted, from an AI powered catalog for 18,000+ internal APIs to platforms for evaluating AI agents and computer vision models.
+I'm a Computer Science and AI new grad from Florida Atlantic University, based in Orlando. Over six internships across 3 different sectors, I've been able to build full stack apps and AI tools: from an AI powered catalog for 18,000+ internal APIs to platforms for evaluating AI agents and computer vision models.
 
-The part I enjoy most is the start of a project, when it's still just an idea. I like working with the people who have the problem, building a prototype quickly, and showing whether it's worth pursuing. Hackathons & internships scratch the same itch, and I want to continue that into my future role.
+The part I enjoy most is the start of a project, when it's still just an idea. I like working with the people who have the problem, building a prototype quickly, and showing whether it's worth pursuing. Hackathons & internships scratch the same itch for me, and I want to continue that into my future role!
 
 I'm interested in Software Engineer, Forward Deployed Engineer, and Applied AI roles.
 
