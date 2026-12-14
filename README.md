@@ -6,13 +6,13 @@
 
 ---
 
-### About me
+### About me! 
 
 I'm a Computer Science and AI new grad from Florida Atlantic University, based in Orlando. Over six internships at Universal, NextEra Energy, and Sparton, I've built full stack apps and AI tools that teams actually adopted, from an AI powered catalog for 18,000+ internal APIs to platforms for evaluating AI agents and computer vision models.
 
-The part I enjoy most is the start of a project, when it's still just an idea. I like working with the people who have the problem, building a prototype quickly, and showing whether it's worth pursuing. Hackathons scratch the same itch, and I took 2nd place competing solo against full teams.
+The part I enjoy most is at the start of a project, when it's still just an idea. I like working with the people who have the problem, building a prototype quickly, and showing whether it's worth pursuing. Hackathons & internships all scratch the same itch for me, which is why I want to continue this work into my first role!
 
-### Find me
+### Find me at...
 
 <p align="center">
   <a href="https://www.mgcapiendo.com/"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/portfolio.png" width="44" alt="Portfolio" title="Portfolio" /></a>
