@@ -2,7 +2,7 @@
   <img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/hero.gif" alt="Manuel Chok Capiendo, Computer Science and AI new grad in Orlando, FL, with a pixel art brachiosaurus walking through a night landscape" width="100%" />
 </p>
 
-<p align="center"><em>There's almost no limit to what you can build or the impact it can have.</em> 🦕</p>
+<p align="center"><em>There's almost no limit to what you can build or the impact it can have.</em> </p>
 
 ---
 
@@ -15,13 +15,13 @@ The part I enjoy most is the start of a project, when it's still just an idea. I
 ### Find me
 
 <p align="center">
-  <a href="https://www.mgcapiendo.com/"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/icons/portfolio.png" width="44" alt="Portfolio" title="Portfolio" /></a>
+  <a href="https://www.mgcapiendo.com/"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/portfolio.png" width="44" alt="Portfolio" title="Portfolio" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/capiendo"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/icons/linkedin.png" width="44" alt="LinkedIn" title="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/capiendo"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/linkedin.png" width="44" alt="LinkedIn" title="LinkedIn" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:manuelgcapiendo@gmail.com"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/icons/email.png" width="44" alt="Email" title="Email" /></a>
+  <a href="mailto:manuelgcapiendo@gmail.com"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/email.png" width="44" alt="Email" title="Email" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.mgcapiendo.com/ManuelCapiendo_Resume.pdf"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/icons/resume.png" width="44" alt="Resume" title="Resume" /></a>
+  <a href="https://www.mgcapiendo.com/ManuelCapiendo_Resume.pdf"><img src="https://github.com/mgcapiendo/mgcapiendo/raw/main/resume.png" width="44" alt="Resume" title="Resume" /></a>
 </p>
 
 
